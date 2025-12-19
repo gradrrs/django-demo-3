@@ -1,0 +1,11 @@
+id,role,full_name,login,password
+1,Администратор,Петров Иван Алексеевич,petrov@kancmail.com,pQ9@4rT
+2,Администратор,Сидорова Мария Владимировна,sidorova@kancmail.com,kL2#7sG
+3,Менеджер,Козлов Андрей Николаевич,kozlov@kancmail.com,mV5!3dF
+4,Менеджер,Михайлова Татьяна Сергеевна,mikhailova@kancmail.com,bN8*1zX
+5,Менеджер,Жуков Алексей Петрович,zhukov@kancmail.com,tR4@6qH
+6,Авторизированный клиент,Морозов Дмитрий Игоревич,morozov@clientmail.ru,wY7#2pL
+7,Авторизированный клиент,Васнецова Екатерина Андреевна,vasnecova@clientmail.ru,fJ3!9gK
+8,Авторизированный клиент,Никитин Олег Валерьевич,nikitin@clientmail.ru,sC5*8vM
+9,Авторизированный клиент,Орлова Светлана Дмитриевна,orlova@clientmail.ru,dH1@4bN
+10,Авторизированный клиент,Щербаков Виктор Александрович,shcherbakov@clientmail.ru,xZ6#2yR
